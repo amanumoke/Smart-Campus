@@ -1,0 +1,1 @@
+"flutter.zip"  rm --cached flutter.zipgit add .git commit -m "remove flutter.zip from tracking"git push origin mainecho flutter.zip 
